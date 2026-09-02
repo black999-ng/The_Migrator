@@ -1,0 +1,5184 @@
+{
+  "timestamp": "2025-12-24_11-29-21",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python_version": "3.13.3",
+  "stats": {
+    "total_packages": 156,
+    "by_language": {
+      "python_pip": 156,
+      "python_conda": 0,
+      "nodejs_npm": 0,
+      "ruby_gem": 0,
+      "rust_cargo": 0,
+      "php_composer": 0
+    },
+    "scan_time": 51.101629
+  },
+  "packages": {
+    "python_pip": {
+      "global": [
+        {
+          "name": "aiohappyeyeballs",
+          "version": "2.6.1"
+        },
+        {
+          "name": "aiohttp",
+          "version": "3.12.15"
+        },
+        {
+          "name": "aiosignal",
+          "version": "1.4.0"
+        },
+        {
+          "name": "annotated-types",
+          "version": "0.7.0"
+        },
+        {
+          "name": "anyio",
+          "version": "3.7.1"
+        },
+        {
+          "name": "appdirs",
+          "version": "1.4.4"
+        },
+        {
+          "name": "attrs",
+          "version": "25.3.0"
+        },
+        {
+          "name": "backoff",
+          "version": "2.2.1"
+        },
+        {
+          "name": "base58",
+          "version": "2.1.1"
+        },
+        {
+          "name": "beautifulsoup4",
+          "version": "4.13.4"
+        },
+        {
+          "name": "bleach",
+          "version": "6.2.0"
+        },
+        {
+          "name": "blinker",
+          "version": "1.9.0"
+        },
+        {
+          "name": "bs4",
+          "version": "0.0.2"
+        },
+        {
+          "name": "cachetools",
+          "version": "5.5.2"
+        },
+        {
+          "name": "certifi",
+          "version": "2025.4.26"
+        },
+        {
+          "name": "cffi",
+          "version": "1.17.1"
+        },
+        {
+          "name": "charset-normalizer",
+          "version": "3.4.2"
+        },
+        {
+          "name": "click",
+          "version": "8.1.8"
+        },
+        {
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "name": "comtypes",
+          "version": "1.4.11"
+        },
+        {
+          "name": "cssselect",
+          "version": "1.3.0"
+        },
+        {
+          "name": "dacite",
+          "version": "1.9.2"
+        },
+        {
+          "name": "Deprecated",
+          "version": "1.2.18"
+        },
+        {
+          "name": "ecdsa",
+          "version": "0.19.1"
+        },
+        {
+          "name": "et_xmlfile",
+          "version": "2.0.0"
+        },
+        {
+          "name": "fake-useragent",
+          "version": "2.2.0"
+        },
+        {
+          "name": "fastapi",
+          "version": "0.103.2"
+        },
+        {
+          "name": "Flask",
+          "version": "3.1.0"
+        },
+        {
+          "name": "Flask-Limiter",
+          "version": "4.0.0"
+        },
+        {
+          "name": "frozenlist",
+          "version": "1.7.0"
+        },
+        {
+          "name": "google-api-core",
+          "version": "2.24.2"
+        },
+        {
+          "name": "google-auth",
+          "version": "2.40.1"
+        },
+        {
+          "name": "google-cloud-vision",
+          "version": "3.10.1"
+        },
+        {
+          "name": "googleapis-common-protos",
+          "version": "1.70.0"
+        },
+        {
+          "name": "greenlet",
+          "version": "3.2.2"
+        },
+        {
+          "name": "grpcio",
+          "version": "1.72.0rc1"
+        },
+        {
+          "name": "grpcio-status",
+          "version": "1.72.0rc1"
+        },
+        {
+          "name": "gTTS",
+          "version": "2.5.4"
+        },
+        {
+          "name": "h11",
+          "version": "0.16.0"
+        },
+        {
+          "name": "html2text",
+          "version": "2025.4.15"
+        },
+        {
+          "name": "idna",
+          "version": "3.10"
+        },
+        {
+          "name": "importlib_metadata",
+          "version": "8.7.0"
+        },
+        {
+          "name": "itsdangerous",
+          "version": "2.2.0"
+        },
+        {
+          "name": "jaconv",
+          "version": "0.4.0"
+        },
+        {
+          "name": "Jinja2",
+          "version": "3.1.6"
+        },
+        {
+          "name": "joblib",
+          "version": "1.5.2"
+        },
+        {
+          "name": "limits",
+          "version": "5.6.0"
+        },
+        {
+          "name": "lxml",
+          "version": "6.0.1"
+        },
+        {
+          "name": "lxml_html_clean",
+          "version": "0.4.2"
+        },
+        {
+          "name": "mailosaur",
+          "version": "7.19.0"
+        },
+        {
+          "name": "mailslurp-client",
+          "version": "15.21.1"
+        },
+        {
+          "name": "markdown-it-py",
+          "version": "3.0.0"
+        },
+        {
+          "name": "MarkupSafe",
+          "version": "3.0.2"
+        },
+        {
+          "name": "mdurl",
+          "version": "0.1.2"
+        },
+        {
+          "name": "metatrader5",
+          "version": "5.0.5430"
+        },
+        {
+          "name": "MouseInfo",
+          "version": "0.1.3"
+        },
+        {
+          "name": "mpmath",
+          "version": "1.3.0"
+        },
+        {
+          "name": "multidict",
+          "version": "6.6.4"
+        },
+        {
+          "name": "mutagen",
+          "version": "1.47.0"
+        },
+        {
+          "name": "numpy",
+          "version": "2.2.6"
+        },
+        {
+          "name": "opencv-python",
+          "version": "4.12.0.88"
+        },
+        {
+          "name": "openpyxl",
+          "version": "3.1.5"
+        },
+        {
+          "name": "ordered-set",
+          "version": "4.1.0"
+        },
+        {
+          "name": "outcome",
+          "version": "1.3.0.post0"
+        },
+        {
+          "name": "packaging",
+          "version": "25.0"
+        },
+        {
+          "name": "pandas",
+          "version": "2.3.3"
+        },
+        {
+          "name": "parse",
+          "version": "1.20.2"
+        },
+        {
+          "name": "pillow",
+          "version": "11.2.1"
+        },
+        {
+          "name": "pip",
+          "version": "25.2"
+        },
+        {
+          "name": "platformdirs",
+          "version": "4.4.0"
+        },
+        {
+          "name": "playwright",
+          "version": "1.52.0"
+        },
+        {
+          "name": "propcache",
+          "version": "0.3.2"
+        },
+        {
+          "name": "proto-plus",
+          "version": "1.26.1"
+        },
+        {
+          "name": "protobuf",
+          "version": "6.30.2"
+        },
+        {
+          "name": "psutil",
+          "version": "7.0.0"
+        },
+        {
+          "name": "pyasn1",
+          "version": "0.6.1"
+        },
+        {
+          "name": "pyasn1_modules",
+          "version": "0.4.2"
+        },
+        {
+          "name": "PyAutoGUI",
+          "version": "0.9.54"
+        },
+        {
+          "name": "pybit",
+          "version": "5.12.0"
+        },
+        {
+          "name": "pycparser",
+          "version": "2.22"
+        },
+        {
+          "name": "pycryptodome",
+          "version": "3.23.0"
+        },
+        {
+          "name": "pydantic",
+          "version": "2.11.9"
+        },
+        {
+          "name": "pydantic_core",
+          "version": "2.33.2"
+        },
+        {
+          "name": "pyee",
+          "version": "11.1.1"
+        },
+        {
+          "name": "PyGetWindow",
+          "version": "0.0.9"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.19.1"
+        },
+        {
+          "name": "pykakasi",
+          "version": "2.3.0"
+        },
+        {
+          "name": "PyMsgBox",
+          "version": "1.0.9"
+        },
+        {
+          "name": "pyperclip",
+          "version": "1.9.0"
+        },
+        {
+          "name": "pypiwin32",
+          "version": "223"
+        },
+        {
+          "name": "pyppeteer",
+          "version": "2.0.0"
+        },
+        {
+          "name": "pyquery",
+          "version": "2.0.1"
+        },
+        {
+          "name": "PyRect",
+          "version": "0.2.0"
+        },
+        {
+          "name": "PyScreeze",
+          "version": "1.0.1"
+        },
+        {
+          "name": "PySocks",
+          "version": "1.7.1"
+        },
+        {
+          "name": "pytesseract",
+          "version": "0.3.13"
+        },
+        {
+          "name": "python-dateutil",
+          "version": "2.9.0.post0"
+        },
+        {
+          "name": "python-dotenv",
+          "version": "1.1.0"
+        },
+        {
+          "name": "python-slugify",
+          "version": "8.0.4"
+        },
+        {
+          "name": "pyttsx3",
+          "version": "2.98"
+        },
+        {
+          "name": "pytube",
+          "version": "15.0.0"
+        },
+        {
+          "name": "pytweening",
+          "version": "1.2.0"
+        },
+        {
+          "name": "pytz",
+          "version": "2025.2"
+        },
+        {
+          "name": "pywhatkit",
+          "version": "5.4"
+        },
+        {
+          "name": "pywin32",
+          "version": "310"
+        },
+        {
+          "name": "RapidFuzz",
+          "version": "3.14.1"
+        },
+        {
+          "name": "redis",
+          "version": "6.4.0"
+        },
+        {
+          "name": "reportlab",
+          "version": "4.4.4"
+        },
+        {
+          "name": "requests",
+          "version": "2.32.3"
+        },
+        {
+          "name": "requests-html",
+          "version": "0.10.0"
+        },
+        {
+          "name": "rich",
+          "version": "13.9.4"
+        },
+        {
+          "name": "rsa",
+          "version": "4.9.1"
+        },
+        {
+          "name": "scikit-learn",
+          "version": "1.7.2"
+        },
+        {
+          "name": "scipy",
+          "version": "1.16.2"
+        },
+        {
+          "name": "selenium",
+          "version": "4.32.0"
+        },
+        {
+          "name": "setuptools",
+          "version": "80.9.0"
+        },
+        {
+          "name": "six",
+          "version": "1.17.0"
+        },
+        {
+          "name": "sniffio",
+          "version": "1.3.1"
+        },
+        {
+          "name": "sortedcontainers",
+          "version": "2.4.0"
+        },
+        {
+          "name": "soundcloud-v2",
+          "version": "1.6.0"
+        },
+        {
+          "name": "soupsieve",
+          "version": "2.7"
+        },
+        {
+          "name": "spotdl",
+          "version": "4.4.2"
+        },
+        {
+          "name": "spotipy",
+          "version": "2.25.1"
+        },
+        {
+          "name": "starlette",
+          "version": "0.27.0"
+        },
+        {
+          "name": "sympy",
+          "version": "1.14.0"
+        },
+        {
+          "name": "syncedlyrics",
+          "version": "1.0.1"
+        },
+        {
+          "name": "ta",
+          "version": "0.11.0"
+        },
+        {
+          "name": "text-unidecode",
+          "version": "1.3"
+        },
+        {
+          "name": "threadpoolctl",
+          "version": "3.6.0"
+        },
+        {
+          "name": "tqdm",
+          "version": "4.67.1"
+        },
+        {
+          "name": "trio",
+          "version": "0.30.0"
+        },
+        {
+          "name": "trio-websocket",
+          "version": "0.12.2"
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.13.2"
+        },
+        {
+          "name": "typing-inspection",
+          "version": "0.4.1"
+        },
+        {
+          "name": "tzdata",
+          "version": "2025.2"
+        },
+        {
+          "name": "tzlocal",
+          "version": "5.3.1"
+        },
+        {
+          "name": "undetected-chromedriver",
+          "version": "3.5.5"
+        },
+        {
+          "name": "Unidecode",
+          "version": "1.4.0"
+        },
+        {
+          "name": "urllib3",
+          "version": "1.26.20"
+        },
+        {
+          "name": "uvicorn",
+          "version": "0.23.2"
+        },
+        {
+          "name": "w3lib",
+          "version": "2.3.1"
+        },
+        {
+          "name": "watchdog",
+          "version": "6.0.0"
+        },
+        {
+          "name": "webdriver-manager",
+          "version": "4.0.2"
+        },
+        {
+          "name": "webencodings",
+          "version": "0.5.1"
+        },
+        {
+          "name": "websocket-client",
+          "version": "1.8.0"
+        },
+        {
+          "name": "websockets",
+          "version": "14.2"
+        },
+        {
+          "name": "Werkzeug",
+          "version": "3.1.3"
+        },
+        {
+          "name": "wheel",
+          "version": "0.45.1"
+        },
+        {
+          "name": "wikipedia",
+          "version": "1.4.0"
+        },
+        {
+          "name": "wrapt",
+          "version": "1.17.3"
+        },
+        {
+          "name": "wsproto",
+          "version": "1.2.0"
+        },
+        {
+          "name": "xgboost",
+          "version": "3.1.1"
+        },
+        {
+          "name": "yarl",
+          "version": "1.20.1"
+        },
+        {
+          "name": "yt-dlp",
+          "version": "2025.9.26"
+        },
+        {
+          "name": "ytmusicapi",
+          "version": "1.11.1"
+        },
+        {
+          "name": "zipp",
+          "version": "3.23.0"
+        }
+      ],
+      "version": null
+    },
+    "python_conda": {
+      "environments": {}
+    },
+    "nodejs_npm": {
+      "global": [],
+      "local_projects": [
+        {
+          "project": "bootstrap",
+          "path": "C:\\Users\\JOHN EBOH\\Documents\\WEB d\\bootstrap-5.3.3",
+          "dependencies": [
+            {
+              "name": "@babel/cli",
+              "version": "^7.23.9"
+            },
+            {
+              "name": "@babel/core",
+              "version": "^7.23.9"
+            },
+            {
+              "name": "@babel/preset-env",
+              "version": "^7.23.9"
+            },
+            {
+              "name": "@popperjs/core",
+              "version": "^2.11.8"
+            },
+            {
+              "name": "@rollup/plugin-babel",
+              "version": "^6.0.4"
+            },
+            {
+              "name": "@rollup/plugin-commonjs",
+              "version": "^25.0.7"
+            },
+            {
+              "name": "@rollup/plugin-node-resolve",
+              "version": "^15.2.3"
+            },
+            {
+              "name": "@rollup/plugin-replace",
+              "version": "^5.0.5"
+            },
+            {
+              "name": "autoprefixer",
+              "version": "^10.4.17"
+            },
+            {
+              "name": "bundlewatch",
+              "version": "^0.3.3"
+            },
+            {
+              "name": "clean-css-cli",
+              "version": "^5.6.3"
+            },
+            {
+              "name": "cross-env",
+              "version": "^7.0.3"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.56.0"
+            },
+            {
+              "name": "eslint-config-xo",
+              "version": "^0.44.0"
+            },
+            {
+              "name": "eslint-plugin-html",
+              "version": "^8.0.0"
+            },
+            {
+              "name": "eslint-plugin-import",
+              "version": "^2.29.1"
+            },
+            {
+              "name": "eslint-plugin-markdown",
+              "version": "^3.0.1"
+            },
+            {
+              "name": "eslint-plugin-unicorn",
+              "version": "^51.0.1"
+            },
+            {
+              "name": "find-unused-sass-variables",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "globby",
+              "version": "^11.1.0"
+            },
+            {
+              "name": "hammer-simulator",
+              "version": "0.0.1"
+            },
+            {
+              "name": "hugo-bin",
+              "version": "^0.119.0"
+            },
+            {
+              "name": "ip",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "jasmine",
+              "version": "^5.1.0"
+            },
+            {
+              "name": "jquery",
+              "version": "^3.7.1"
+            },
+            {
+              "name": "karma",
+              "version": "^6.4.2"
+            },
+            {
+              "name": "karma-browserstack-launcher",
+              "version": "1.4.0"
+            },
+            {
+              "name": "karma-chrome-launcher",
+              "version": "^3.2.0"
+            },
+            {
+              "name": "karma-coverage-istanbul-reporter",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "karma-detect-browsers",
+              "version": "^2.3.3"
+            },
+            {
+              "name": "karma-firefox-launcher",
+              "version": "^2.1.2"
+            },
+            {
+              "name": "karma-jasmine",
+              "version": "^5.1.0"
+            },
+            {
+              "name": "karma-jasmine-html-reporter",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "karma-rollup-preprocessor",
+              "version": "7.0.7"
+            },
+            {
+              "name": "lockfile-lint",
+              "version": "^4.13.1"
+            },
+            {
+              "name": "nodemon",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "npm-run-all2",
+              "version": "^6.1.2"
+            },
+            {
+              "name": "postcss",
+              "version": "^8.4.35"
+            },
+            {
+              "name": "postcss-cli",
+              "version": "^11.0.0"
+            },
+            {
+              "name": "rollup",
+              "version": "^4.12.0"
+            },
+            {
+              "name": "rollup-plugin-istanbul",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "rtlcss",
+              "version": "^4.1.1"
+            },
+            {
+              "name": "sass",
+              "version": "^1.71.0"
+            },
+            {
+              "name": "sass-true",
+              "version": "^7.0.1"
+            },
+            {
+              "name": "shelljs",
+              "version": "^0.8.5"
+            },
+            {
+              "name": "stylelint",
+              "version": "^16.2.1"
+            },
+            {
+              "name": "stylelint-config-twbs-bootstrap",
+              "version": "^14.0.0"
+            },
+            {
+              "name": "terser",
+              "version": "^5.27.2"
+            },
+            {
+              "name": "vnu-jar",
+              "version": "23.4.11"
+            },
+            {
+              "name": "@popperjs/core",
+              "version": "^2.11.8"
+            }
+          ]
+        },
+        {
+          "project": "john-eboh",
+          "path": "C:\\Users\\JOHN EBOH",
+          "dependencies": [
+            {
+              "name": "@solana/wallet-adapter-base",
+              "version": "^0.9.27"
+            },
+            {
+              "name": "@solana/web3.js",
+              "version": "^1.98.4"
+            },
+            {
+              "name": "@walletconnect/sign-client",
+              "version": "^2.21.8"
+            },
+            {
+              "name": "@whiskeysockets/baileys",
+              "version": "^6.7.18"
+            },
+            {
+              "name": "axios",
+              "version": "^1.12.2"
+            },
+            {
+              "name": "chalk",
+              "version": "^5.6.0"
+            },
+            {
+              "name": "cheerio",
+              "version": "^1.1.2"
+            },
+            {
+              "name": "colors",
+              "version": "^1.4.0"
+            },
+            {
+              "name": "node-fetch",
+              "version": "^3.3.2"
+            },
+            {
+              "name": "p-limit",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "pino",
+              "version": "^9.7.0"
+            },
+            {
+              "name": "playwright",
+              "version": "^1.55.0"
+            },
+            {
+              "name": "request-promise",
+              "version": "^4.2.6"
+            },
+            {
+              "name": "tweetnacl",
+              "version": "^1.0.3"
+            },
+            {
+              "name": "winston",
+              "version": "^3.17.0"
+            }
+          ]
+        },
+        {
+          "project": "fiazzymd",
+          "path": "C:\\Users\\JOHN EBOH\\Downloads\\fiazzymd-main",
+          "dependencies": [
+            {
+              "name": "@distube/ytdl-core",
+              "version": "^4.16.12"
+            },
+            {
+              "name": "@ffmpeg-installer/ffmpeg",
+              "version": "^1.1.0"
+            },
+            {
+              "name": "@google/genai",
+              "version": "^1.30.0"
+            },
+            {
+              "name": "@whiskeysockets/baileys",
+              "version": "7.0.0-rc.9"
+            },
+            {
+              "name": "@ybd-project/ytdl-core",
+              "version": "^6.0.8"
+            },
+            {
+              "name": "axios",
+              "version": "^1.6.0"
+            },
+            {
+              "name": "cheerio",
+              "version": "^1.0.0-rc.12"
+            },
+            {
+              "name": "dotenv",
+              "version": "^17.2.3"
+            },
+            {
+              "name": "ffmpeg-static",
+              "version": "^5.3.0"
+            },
+            {
+              "name": "fluent-ffmpeg",
+              "version": "^2.1.3"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.3.2"
+            },
+            {
+              "name": "mumaker",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "node-fecth",
+              "version": "0.0.1-security"
+            },
+            {
+              "name": "node-fetch",
+              "version": "^3.3.2"
+            },
+            {
+              "name": "node-id3",
+              "version": "^0.2.9"
+            },
+            {
+              "name": "node-youtube-music",
+              "version": "^0.10.3"
+            },
+            {
+              "name": "pino",
+              "version": "^10.1.0"
+            },
+            {
+              "name": "play-dl",
+              "version": "^1.9.7"
+            },
+            {
+              "name": "pm2",
+              "version": "^5.3.0"
+            },
+            {
+              "name": "qrcode-terminal",
+              "version": "^0.12.0"
+            },
+            {
+              "name": "ruhend-scraper",
+              "version": "^9.0.8"
+            },
+            {
+              "name": "sharp",
+              "version": "^0.34.5"
+            },
+            {
+              "name": "undici",
+              "version": "^7.16.0"
+            },
+            {
+              "name": "wa-sticker-formatter",
+              "version": "^4.4.4"
+            },
+            {
+              "name": "youtube-yts",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "yt-search",
+              "version": "^2.13.1"
+            },
+            {
+              "name": "ytdl-core",
+              "version": "^4.11.5"
+            }
+          ]
+        },
+        {
+          "project": "Blaxk_TCF",
+          "path": "C:\\Users\\JOHN EBOH\\Downloads\\scripts\\WhatsApp new",
+          "dependencies": [
+            {
+              "name": "@distube/ytdl-core",
+              "version": "^4.16.12"
+            },
+            {
+              "name": "@google/genai",
+              "version": "^1.30.0"
+            },
+            {
+              "name": "@whiskeysockets/baileys",
+              "version": "7.0.0-rc.9"
+            },
+            {
+              "name": "axios",
+              "version": "^1.6.0"
+            },
+            {
+              "name": "cheerio",
+              "version": "^1.0.0-rc.12"
+            },
+            {
+              "name": "dotenv",
+              "version": "^17.2.3"
+            },
+            {
+              "name": "express",
+              "version": "^4.18.2"
+            },
+            {
+              "name": "node-fetch",
+              "version": "^3.3.2"
+            },
+            {
+              "name": "pino",
+              "version": "^10.1.0"
+            },
+            {
+              "name": "qrcode-terminal",
+              "version": "^0.12.0"
+            },
+            {
+              "name": "sharp",
+              "version": "^0.34.5"
+            },
+            {
+              "name": "wa-sticker-formatter",
+              "version": "^4.4.4"
+            },
+            {
+              "name": "yt-search",
+              "version": "^2.13.1"
+            },
+            {
+              "name": "pm2",
+              "version": "^5.3.0"
+            }
+          ]
+        },
+        {
+          "project": "spl-token-wallet",
+          "path": "C:\\Users\\JOHN EBOH\\Downloads\\scripts\\PANDA&AI\\spl-token-wallet",
+          "dependencies": [
+            {
+              "name": "@bonfida/spl-name-service",
+              "version": "^0.1.24"
+            },
+            {
+              "name": "@ledgerhq/hw-transport-webhid",
+              "version": "^5.51.1"
+            },
+            {
+              "name": "@material-ui/core",
+              "version": "^4.11.4"
+            },
+            {
+              "name": "@material-ui/icons",
+              "version": "^4.11.2"
+            },
+            {
+              "name": "@material-ui/lab",
+              "version": "^4.0.0-alpha.58"
+            },
+            {
+              "name": "@project-serum/anchor",
+              "version": "^0.7.0"
+            },
+            {
+              "name": "@project-serum/serum",
+              "version": "^0.13.33"
+            },
+            {
+              "name": "@project-serum/swap-ui",
+              "version": "^0.2.4"
+            },
+            {
+              "name": "@project-serum/token",
+              "version": "^0.0.1-alpha.3"
+            },
+            {
+              "name": "@solana/spl-token-registry",
+              "version": "^0.2.102"
+            },
+            {
+              "name": "@solana/web3.js",
+              "version": "^1.17.0"
+            },
+            {
+              "name": "@testing-library/jest-dom",
+              "version": "^5.11.6"
+            },
+            {
+              "name": "@testing-library/react",
+              "version": "^11.2.2"
+            },
+            {
+              "name": "@testing-library/user-event",
+              "version": "^12.6.0"
+            },
+            {
+              "name": "@types/bn.js",
+              "version": "^4.11.6"
+            },
+            {
+              "name": "@types/jest",
+              "version": "^26.0.14"
+            },
+            {
+              "name": "@types/node",
+              "version": "^14.11.4"
+            },
+            {
+              "name": "@types/react",
+              "version": "^17.0.0"
+            },
+            {
+              "name": "@types/react-dom",
+              "version": "^17.0.0"
+            },
+            {
+              "name": "bip32",
+              "version": "^2.0.5"
+            },
+            {
+              "name": "bip39",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "bn.js",
+              "version": "^5.1.2"
+            },
+            {
+              "name": "bs58",
+              "version": "^4.0.1"
+            },
+            {
+              "name": "buffer-layout",
+              "version": "^1.2.0"
+            },
+            {
+              "name": "ed25519-hd-key",
+              "version": "^1.2.0"
+            },
+            {
+              "name": "immutable-tuple",
+              "version": "^0.4.10"
+            },
+            {
+              "name": "material-ui-popup-state",
+              "version": "^1.8.3"
+            },
+            {
+              "name": "mdi-material-ui",
+              "version": "^6.21.0"
+            },
+            {
+              "name": "notistack",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "qrcode.react",
+              "version": "^1.0.0"
+            },
+            {
+              "name": "react",
+              "version": "^17.0.1"
+            },
+            {
+              "name": "react-async-hook",
+              "version": "^3.6.2"
+            },
+            {
+              "name": "react-copy-to-clipboard",
+              "version": "^5.0.3"
+            },
+            {
+              "name": "react-dom",
+              "version": "^17.0.1"
+            },
+            {
+              "name": "react-scripts",
+              "version": "4.0.1"
+            },
+            {
+              "name": "tweetnacl",
+              "version": "^1.0.3"
+            },
+            {
+              "name": "typescript",
+              "version": "4.1.3"
+            },
+            {
+              "name": "web3",
+              "version": "^1.2.11"
+            },
+            {
+              "name": "@types/react-copy-to-clipboard",
+              "version": "^5.0.1"
+            },
+            {
+              "name": "gh-pages",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "git-format-staged",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "husky",
+              "version": "^4.3.6"
+            },
+            {
+              "name": "prettier",
+              "version": "^2.2.1"
+            }
+          ]
+        },
+        {
+          "project": "donation-react",
+          "path": "C:\\Users\\JOHN EBOH\\Downloads\\scripts\\Dr. Robert Joshua Site Project\\donations\\donation-react",
+          "dependencies": [
+            {
+              "name": "react",
+              "version": "^19.2.0"
+            },
+            {
+              "name": "react-dom",
+              "version": "^19.2.0"
+            },
+            {
+              "name": "@eslint/js",
+              "version": "^9.39.1"
+            },
+            {
+              "name": "@types/node",
+              "version": "^24.10.1"
+            },
+            {
+              "name": "@types/react",
+              "version": "^19.2.5"
+            },
+            {
+              "name": "@types/react-dom",
+              "version": "^19.2.3"
+            },
+            {
+              "name": "@vitejs/plugin-react",
+              "version": "^5.1.1"
+            },
+            {
+              "name": "eslint",
+              "version": "^9.39.1"
+            },
+            {
+              "name": "eslint-plugin-react-hooks",
+              "version": "^7.0.1"
+            },
+            {
+              "name": "eslint-plugin-react-refresh",
+              "version": "^0.4.24"
+            },
+            {
+              "name": "globals",
+              "version": "^16.5.0"
+            },
+            {
+              "name": "typescript",
+              "version": "~5.9.3"
+            },
+            {
+              "name": "typescript-eslint",
+              "version": "^8.46.4"
+            },
+            {
+              "name": "vite",
+              "version": "npm:rolldown-vite@7.2.5"
+            }
+          ]
+        },
+        {
+          "project": "crush-checker",
+          "path": "C:\\Users\\JOHN EBOH\\Downloads\\scripts\\Crush\\client",
+          "dependencies": [
+            {
+              "name": "@react-three/drei",
+              "version": "^9.88.0"
+            },
+            {
+              "name": "@react-three/fiber",
+              "version": "^8.15.11"
+            },
+            {
+              "name": "axios",
+              "version": "^1.6.0"
+            },
+            {
+              "name": "framer-motion",
+              "version": "^10.16.4"
+            },
+            {
+              "name": "fuse.js",
+              "version": "^6.6.2"
+            },
+            {
+              "name": "react",
+              "version": "^18.2.0"
+            },
+            {
+              "name": "react-confetti",
+              "version": "^6.4.0"
+            },
+            {
+              "name": "react-dom",
+              "version": "^18.2.0"
+            },
+            {
+              "name": "react-router-dom",
+              "version": "^6.18.0"
+            },
+            {
+              "name": "react-use",
+              "version": "^17.6.0"
+            },
+            {
+              "name": "three",
+              "version": "^0.158.0"
+            },
+            {
+              "name": "@types/react",
+              "version": "^18.2.15"
+            },
+            {
+              "name": "@types/react-dom",
+              "version": "^18.2.7"
+            },
+            {
+              "name": "@vitejs/plugin-react",
+              "version": "^4.0.3"
+            },
+            {
+              "name": "autoprefixer",
+              "version": "^10.4.16"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.45.0"
+            },
+            {
+              "name": "eslint-plugin-react",
+              "version": "^7.32.2"
+            },
+            {
+              "name": "eslint-plugin-react-hooks",
+              "version": "^4.6.0"
+            },
+            {
+              "name": "eslint-plugin-react-refresh",
+              "version": "^0.4.3"
+            },
+            {
+              "name": "postcss",
+              "version": "^8.4.31"
+            },
+            {
+              "name": "tailwindcss",
+              "version": "^3.3.5"
+            },
+            {
+              "name": "vite",
+              "version": "^4.4.5"
+            }
+          ]
+        },
+        {
+          "project": "crush-checker-server",
+          "path": "C:\\Users\\JOHN EBOH\\Downloads\\scripts\\Crush\\server",
+          "dependencies": [
+            {
+              "name": "cors",
+              "version": "^2.8.5"
+            },
+            {
+              "name": "express",
+              "version": "^4.18.2"
+            },
+            {
+              "name": "fuse.js",
+              "version": "^6.6.2"
+            },
+            {
+              "name": "nodemon",
+              "version": "^3.0.1"
+            }
+          ]
+        },
+        {
+          "project": "bootstrap",
+          "path": "C:\\Users\\JOHN EBOH\\Documents\\WEB d\\bootstrap-5.3.3",
+          "dependencies": [
+            {
+              "name": "@babel/cli",
+              "version": "^7.23.9"
+            },
+            {
+              "name": "@babel/core",
+              "version": "^7.23.9"
+            },
+            {
+              "name": "@babel/preset-env",
+              "version": "^7.23.9"
+            },
+            {
+              "name": "@popperjs/core",
+              "version": "^2.11.8"
+            },
+            {
+              "name": "@rollup/plugin-babel",
+              "version": "^6.0.4"
+            },
+            {
+              "name": "@rollup/plugin-commonjs",
+              "version": "^25.0.7"
+            },
+            {
+              "name": "@rollup/plugin-node-resolve",
+              "version": "^15.2.3"
+            },
+            {
+              "name": "@rollup/plugin-replace",
+              "version": "^5.0.5"
+            },
+            {
+              "name": "autoprefixer",
+              "version": "^10.4.17"
+            },
+            {
+              "name": "bundlewatch",
+              "version": "^0.3.3"
+            },
+            {
+              "name": "clean-css-cli",
+              "version": "^5.6.3"
+            },
+            {
+              "name": "cross-env",
+              "version": "^7.0.3"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.56.0"
+            },
+            {
+              "name": "eslint-config-xo",
+              "version": "^0.44.0"
+            },
+            {
+              "name": "eslint-plugin-html",
+              "version": "^8.0.0"
+            },
+            {
+              "name": "eslint-plugin-import",
+              "version": "^2.29.1"
+            },
+            {
+              "name": "eslint-plugin-markdown",
+              "version": "^3.0.1"
+            },
+            {
+              "name": "eslint-plugin-unicorn",
+              "version": "^51.0.1"
+            },
+            {
+              "name": "find-unused-sass-variables",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "globby",
+              "version": "^11.1.0"
+            },
+            {
+              "name": "hammer-simulator",
+              "version": "0.0.1"
+            },
+            {
+              "name": "hugo-bin",
+              "version": "^0.119.0"
+            },
+            {
+              "name": "ip",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "jasmine",
+              "version": "^5.1.0"
+            },
+            {
+              "name": "jquery",
+              "version": "^3.7.1"
+            },
+            {
+              "name": "karma",
+              "version": "^6.4.2"
+            },
+            {
+              "name": "karma-browserstack-launcher",
+              "version": "1.4.0"
+            },
+            {
+              "name": "karma-chrome-launcher",
+              "version": "^3.2.0"
+            },
+            {
+              "name": "karma-coverage-istanbul-reporter",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "karma-detect-browsers",
+              "version": "^2.3.3"
+            },
+            {
+              "name": "karma-firefox-launcher",
+              "version": "^2.1.2"
+            },
+            {
+              "name": "karma-jasmine",
+              "version": "^5.1.0"
+            },
+            {
+              "name": "karma-jasmine-html-reporter",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "karma-rollup-preprocessor",
+              "version": "7.0.7"
+            },
+            {
+              "name": "lockfile-lint",
+              "version": "^4.13.1"
+            },
+            {
+              "name": "nodemon",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "npm-run-all2",
+              "version": "^6.1.2"
+            },
+            {
+              "name": "postcss",
+              "version": "^8.4.35"
+            },
+            {
+              "name": "postcss-cli",
+              "version": "^11.0.0"
+            },
+            {
+              "name": "rollup",
+              "version": "^4.12.0"
+            },
+            {
+              "name": "rollup-plugin-istanbul",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "rtlcss",
+              "version": "^4.1.1"
+            },
+            {
+              "name": "sass",
+              "version": "^1.71.0"
+            },
+            {
+              "name": "sass-true",
+              "version": "^7.0.1"
+            },
+            {
+              "name": "shelljs",
+              "version": "^0.8.5"
+            },
+            {
+              "name": "stylelint",
+              "version": "^16.2.1"
+            },
+            {
+              "name": "stylelint-config-twbs-bootstrap",
+              "version": "^14.0.0"
+            },
+            {
+              "name": "terser",
+              "version": "^5.27.2"
+            },
+            {
+              "name": "vnu-jar",
+              "version": "23.4.11"
+            },
+            {
+              "name": "@popperjs/core",
+              "version": "^2.11.8"
+            }
+          ]
+        },
+        {
+          "project": "Code",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app",
+          "dependencies": [
+            {
+              "name": "@microsoft/1ds-core-js",
+              "version": "^3.2.13"
+            },
+            {
+              "name": "@microsoft/1ds-post-js",
+              "version": "^3.2.13"
+            },
+            {
+              "name": "@parcel/watcher",
+              "version": "parcel-bundler/watcher#1ca032aa8339260a8a3bcf825c3a1a71e3e43542"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^7.5.8"
+            },
+            {
+              "name": "@vscode/deviceid",
+              "version": "^0.1.1"
+            },
+            {
+              "name": "@vscode/iconv-lite-umd",
+              "version": "0.7.1"
+            },
+            {
+              "name": "@vscode/policy-watcher",
+              "version": "^1.3.2"
+            },
+            {
+              "name": "@vscode/proxy-agent",
+              "version": "^0.36.0"
+            },
+            {
+              "name": "@vscode/ripgrep",
+              "version": "^1.15.13"
+            },
+            {
+              "name": "@vscode/spdlog",
+              "version": "^0.15.2"
+            },
+            {
+              "name": "@vscode/sqlite3",
+              "version": "5.1.10-vscode"
+            },
+            {
+              "name": "@vscode/sudo-prompt",
+              "version": "9.3.1"
+            },
+            {
+              "name": "@vscode/tree-sitter-wasm",
+              "version": "^0.3.0"
+            },
+            {
+              "name": "@vscode/vscode-languagedetection",
+              "version": "1.0.21"
+            },
+            {
+              "name": "@vscode/windows-mutex",
+              "version": "^0.5.0"
+            },
+            {
+              "name": "@vscode/windows-process-tree",
+              "version": "^0.6.0"
+            },
+            {
+              "name": "@vscode/windows-registry",
+              "version": "^1.1.0"
+            },
+            {
+              "name": "@xterm/addon-clipboard",
+              "version": "^0.2.0-beta.119"
+            },
+            {
+              "name": "@xterm/addon-image",
+              "version": "^0.9.0-beta.136"
+            },
+            {
+              "name": "@xterm/addon-ligatures",
+              "version": "^0.10.0-beta.136"
+            },
+            {
+              "name": "@xterm/addon-progress",
+              "version": "^0.2.0-beta.42"
+            },
+            {
+              "name": "@xterm/addon-search",
+              "version": "^0.16.0-beta.136"
+            },
+            {
+              "name": "@xterm/addon-serialize",
+              "version": "^0.14.0-beta.136"
+            },
+            {
+              "name": "@xterm/addon-unicode11",
+              "version": "^0.9.0-beta.136"
+            },
+            {
+              "name": "@xterm/addon-webgl",
+              "version": "^0.19.0-beta.136"
+            },
+            {
+              "name": "@xterm/headless",
+              "version": "^5.6.0-beta.136"
+            },
+            {
+              "name": "@xterm/xterm",
+              "version": "^5.6.0-beta.136"
+            },
+            {
+              "name": "http-proxy-agent",
+              "version": "^7.0.0"
+            },
+            {
+              "name": "https-proxy-agent",
+              "version": "^7.0.2"
+            },
+            {
+              "name": "jschardet",
+              "version": "3.1.4"
+            },
+            {
+              "name": "katex",
+              "version": "^0.16.22"
+            },
+            {
+              "name": "kerberos",
+              "version": "2.1.1"
+            },
+            {
+              "name": "minimist",
+              "version": "^1.2.8"
+            },
+            {
+              "name": "native-is-elevated",
+              "version": "0.8.0"
+            },
+            {
+              "name": "native-keymap",
+              "version": "^3.3.5"
+            },
+            {
+              "name": "native-watchdog",
+              "version": "^1.4.1"
+            },
+            {
+              "name": "node-pty",
+              "version": "1.1.0-beta35"
+            },
+            {
+              "name": "open",
+              "version": "^10.1.2"
+            },
+            {
+              "name": "tas-client",
+              "version": "0.3.1"
+            },
+            {
+              "name": "undici",
+              "version": "^7.9.0"
+            },
+            {
+              "name": "v8-inspect-profiler",
+              "version": "^0.1.1"
+            },
+            {
+              "name": "vscode-oniguruma",
+              "version": "1.7.0"
+            },
+            {
+              "name": "vscode-regexpp",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "vscode-textmate",
+              "version": "^9.2.1"
+            },
+            {
+              "name": "yauzl",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "yazl",
+              "version": "^2.4.3"
+            },
+            {
+              "name": "@playwright/test",
+              "version": "^1.56.1"
+            },
+            {
+              "name": "@stylistic/eslint-plugin-ts",
+              "version": "^2.8.0"
+            },
+            {
+              "name": "@types/cookie",
+              "version": "^0.3.3"
+            },
+            {
+              "name": "@types/debug",
+              "version": "^4.1.5"
+            },
+            {
+              "name": "@types/eslint",
+              "version": "^9.6.1"
+            },
+            {
+              "name": "@types/gulp-svgmin",
+              "version": "^1.2.1"
+            },
+            {
+              "name": "@types/http-proxy-agent",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "@types/kerberos",
+              "version": "^1.1.2"
+            },
+            {
+              "name": "@types/minimist",
+              "version": "^1.2.1"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.10"
+            },
+            {
+              "name": "@types/node",
+              "version": "^22.18.10"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^10.0.2"
+            },
+            {
+              "name": "@types/sinon-test",
+              "version": "^2.4.2"
+            },
+            {
+              "name": "@types/trusted-types",
+              "version": "^2.0.7"
+            },
+            {
+              "name": "@types/vscode-notebook-renderer",
+              "version": "^1.72.0"
+            },
+            {
+              "name": "@types/webpack",
+              "version": "^5.28.5"
+            },
+            {
+              "name": "@types/wicg-file-system-access",
+              "version": "^2023.10.7"
+            },
+            {
+              "name": "@types/windows-foreground-love",
+              "version": "^0.3.0"
+            },
+            {
+              "name": "@types/winreg",
+              "version": "^1.2.30"
+            },
+            {
+              "name": "@types/yauzl",
+              "version": "^2.10.0"
+            },
+            {
+              "name": "@types/yazl",
+              "version": "^2.4.2"
+            },
+            {
+              "name": "@typescript-eslint/utils",
+              "version": "^8.45.0"
+            },
+            {
+              "name": "@typescript/native-preview",
+              "version": "^7.0.0-dev.20250812.1"
+            },
+            {
+              "name": "@vscode/gulp-electron",
+              "version": "^1.38.2"
+            },
+            {
+              "name": "@vscode/l10n-dev",
+              "version": "0.0.35"
+            },
+            {
+              "name": "@vscode/telemetry-extractor",
+              "version": "^1.10.2"
+            },
+            {
+              "name": "@vscode/test-cli",
+              "version": "^0.0.6"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.4.0"
+            },
+            {
+              "name": "@vscode/test-web",
+              "version": "^0.0.76"
+            },
+            {
+              "name": "@vscode/v8-heap-parser",
+              "version": "^0.1.0"
+            },
+            {
+              "name": "@vscode/vscode-perf",
+              "version": "^0.0.19"
+            },
+            {
+              "name": "@webgpu/types",
+              "version": "^0.1.66"
+            },
+            {
+              "name": "ansi-colors",
+              "version": "^3.2.3"
+            },
+            {
+              "name": "asar",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "chromium-pickle-js",
+              "version": "^0.2.0"
+            },
+            {
+              "name": "cookie",
+              "version": "^0.7.2"
+            },
+            {
+              "name": "copy-webpack-plugin",
+              "version": "^11.0.0"
+            },
+            {
+              "name": "css-loader",
+              "version": "^6.9.1"
+            },
+            {
+              "name": "debounce",
+              "version": "^1.0.0"
+            },
+            {
+              "name": "deemon",
+              "version": "^1.13.6"
+            },
+            {
+              "name": "electron",
+              "version": "39.2.3"
+            },
+            {
+              "name": "eslint",
+              "version": "^9.36.0"
+            },
+            {
+              "name": "eslint-formatter-compact",
+              "version": "^8.40.0"
+            },
+            {
+              "name": "eslint-plugin-header",
+              "version": "3.1.1"
+            },
+            {
+              "name": "eslint-plugin-jsdoc",
+              "version": "^50.3.1"
+            },
+            {
+              "name": "event-stream",
+              "version": "3.3.4"
+            },
+            {
+              "name": "fancy-log",
+              "version": "^1.3.3"
+            },
+            {
+              "name": "file-loader",
+              "version": "^6.2.0"
+            },
+            {
+              "name": "glob",
+              "version": "^5.0.13"
+            },
+            {
+              "name": "gulp",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "gulp-azure-storage",
+              "version": "^0.12.1"
+            },
+            {
+              "name": "gulp-bom",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "gulp-buffer",
+              "version": "0.0.2"
+            },
+            {
+              "name": "gulp-filter",
+              "version": "^5.1.0"
+            },
+            {
+              "name": "gulp-flatmap",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "gulp-gunzip",
+              "version": "^1.0.0"
+            },
+            {
+              "name": "gulp-gzip",
+              "version": "^1.4.2"
+            },
+            {
+              "name": "gulp-json-editor",
+              "version": "^2.5.0"
+            },
+            {
+              "name": "gulp-plumber",
+              "version": "^1.2.0"
+            },
+            {
+              "name": "gulp-rename",
+              "version": "^1.2.0"
+            },
+            {
+              "name": "gulp-replace",
+              "version": "^0.5.4"
+            },
+            {
+              "name": "gulp-sourcemaps",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "gulp-svgmin",
+              "version": "^4.1.0"
+            },
+            {
+              "name": "gulp-untar",
+              "version": "^0.0.7"
+            },
+            {
+              "name": "husky",
+              "version": "^0.13.1"
+            },
+            {
+              "name": "innosetup",
+              "version": "^6.4.1"
+            },
+            {
+              "name": "istanbul-lib-coverage",
+              "version": "^3.2.0"
+            },
+            {
+              "name": "istanbul-lib-instrument",
+              "version": "^6.0.1"
+            },
+            {
+              "name": "istanbul-lib-report",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "istanbul-lib-source-maps",
+              "version": "^4.0.1"
+            },
+            {
+              "name": "istanbul-reports",
+              "version": "^3.1.5"
+            },
+            {
+              "name": "lazy.js",
+              "version": "^0.4.2"
+            },
+            {
+              "name": "merge-options",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "mime",
+              "version": "^1.4.1"
+            },
+            {
+              "name": "minimatch",
+              "version": "^3.0.4"
+            },
+            {
+              "name": "mocha",
+              "version": "^10.8.2"
+            },
+            {
+              "name": "mocha-junit-reporter",
+              "version": "^2.2.1"
+            },
+            {
+              "name": "mocha-multi-reporters",
+              "version": "^1.5.1"
+            },
+            {
+              "name": "npm-run-all",
+              "version": "^4.1.5"
+            },
+            {
+              "name": "os-browserify",
+              "version": "^0.3.0"
+            },
+            {
+              "name": "p-all",
+              "version": "^1.0.0"
+            },
+            {
+              "name": "path-browserify",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "pump",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "rcedit",
+              "version": "^1.1.0"
+            },
+            {
+              "name": "rimraf",
+              "version": "^2.2.8"
+            },
+            {
+              "name": "sinon",
+              "version": "^12.0.1"
+            },
+            {
+              "name": "sinon-test",
+              "version": "^3.1.3"
+            },
+            {
+              "name": "source-map",
+              "version": "0.6.1"
+            },
+            {
+              "name": "source-map-support",
+              "version": "^0.3.2"
+            },
+            {
+              "name": "style-loader",
+              "version": "^3.3.2"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.5.1"
+            },
+            {
+              "name": "tsec",
+              "version": "0.2.7"
+            },
+            {
+              "name": "tslib",
+              "version": "^2.6.3"
+            },
+            {
+              "name": "typescript",
+              "version": "^6.0.0-dev.20251110"
+            },
+            {
+              "name": "typescript-eslint",
+              "version": "^8.45.0"
+            },
+            {
+              "name": "util",
+              "version": "^0.12.4"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.94.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^5.1.4"
+            },
+            {
+              "name": "webpack-stream",
+              "version": "^7.0.0"
+            },
+            {
+              "name": "xml2js",
+              "version": "^0.5.0"
+            },
+            {
+              "name": "yaserver",
+              "version": "^0.4.0"
+            },
+            {
+              "name": "zx",
+              "version": "^8.8.5"
+            }
+          ]
+        },
+        {
+          "project": "builtin-notebook-renderers",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\notebook-renderers",
+          "dependencies": [
+            {
+              "name": "@types/jsdom",
+              "version": "^21.1.0"
+            },
+            {
+              "name": "@types/node",
+              "version": "^22.18.10"
+            },
+            {
+              "name": "@types/vscode-notebook-renderer",
+              "version": "^1.60.0"
+            },
+            {
+              "name": "jsdom",
+              "version": "^21.1.1"
+            }
+          ]
+        },
+        {
+          "project": "vscode-json-languageserver",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\json-language-features\\server",
+          "dependencies": [
+            {
+              "name": "@vscode/l10n",
+              "version": "^0.0.18"
+            },
+            {
+              "name": "jsonc-parser",
+              "version": "^3.3.1"
+            },
+            {
+              "name": "request-light",
+              "version": "^0.8.0"
+            },
+            {
+              "name": "vscode-json-languageservice",
+              "version": "^5.6.4"
+            },
+            {
+              "name": "vscode-languageserver",
+              "version": "^10.0.0-next.15"
+            },
+            {
+              "name": "vscode-uri",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.10"
+            },
+            {
+              "name": "@types/node",
+              "version": "22.x"
+            }
+          ]
+        },
+        {
+          "project": "vscode-html-languageserver",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\html-language-features\\server",
+          "dependencies": [
+            {
+              "name": "@vscode/l10n",
+              "version": "^0.0.18"
+            },
+            {
+              "name": "vscode-css-languageservice",
+              "version": "^6.3.9"
+            },
+            {
+              "name": "vscode-html-languageservice",
+              "version": "^5.6.1"
+            },
+            {
+              "name": "vscode-languageserver",
+              "version": "^10.0.0-next.15"
+            },
+            {
+              "name": "vscode-languageserver-textdocument",
+              "version": "^1.0.12"
+            },
+            {
+              "name": "vscode-uri",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.10"
+            },
+            {
+              "name": "@types/node",
+              "version": "22.x"
+            }
+          ]
+        },
+        {
+          "project": "vscode-css-languageserver",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\css-language-features\\server",
+          "dependencies": [
+            {
+              "name": "@vscode/l10n",
+              "version": "^0.0.18"
+            },
+            {
+              "name": "vscode-css-languageservice",
+              "version": "^6.3.9"
+            },
+            {
+              "name": "vscode-languageserver",
+              "version": "^10.0.0-next.15"
+            },
+            {
+              "name": "vscode-uri",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.10"
+            },
+            {
+              "name": "@types/node",
+              "version": "22.x"
+            }
+          ]
+        },
+        {
+          "project": "@whiskeysockets/libsignal-node",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\pnpm\\store\\v10\\tmp\\_tmp_1856_09c6d7411b36a3b5a403e3efea779a67",
+          "dependencies": [
+            {
+              "name": "curve25519-js",
+              "version": "^0.0.4"
+            },
+            {
+              "name": "protobufjs",
+              "version": "6.8.8"
+            },
+            {
+              "name": "eslint",
+              "version": "6.0.1"
+            }
+          ]
+        },
+        {
+          "project": "@whiskeysockets/eslint-config",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\pnpm\\store\\v10\\tmp\\_tmp_1856_8f7569334b18e8b097843a5e67f4f7de",
+          "dependencies": [
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^8.37.0"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^8.37.0"
+            },
+            {
+              "name": "eslint-plugin-simple-import-sort",
+              "version": "^12.1.1"
+            },
+            {
+              "name": "@eslint/eslintrc",
+              "version": "^3.3.1"
+            },
+            {
+              "name": "@eslint/js",
+              "version": "^9.31.0"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.8.2"
+            },
+            {
+              "name": "eslint",
+              "version": "^9.31.0"
+            },
+            {
+              "name": "typescript",
+              "version": ">=4"
+            }
+          ]
+        },
+        {
+          "project": "@whiskeysockets/libsignal-node",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\pnpm\\store\\v10\\tmp\\_tmp_2132_307e1041a3e1ff5d477781d22e1f4501",
+          "dependencies": [
+            {
+              "name": "curve25519-js",
+              "version": "^0.0.4"
+            },
+            {
+              "name": "protobufjs",
+              "version": "6.8.8"
+            },
+            {
+              "name": "eslint",
+              "version": "6.0.1"
+            }
+          ]
+        },
+        {
+          "project": "unknown",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\pnpm\\.tools\\pnpm\\10.23.0",
+          "dependencies": [
+            {
+              "name": "pnpm",
+              "version": "10.23.0"
+            }
+          ]
+        },
+        {
+          "project": "unknown",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\pnpm\\.tools\\pnpm\\10.23.0_tmp_18280",
+          "dependencies": [
+            {
+              "name": "pnpm",
+              "version": "10.23.0"
+            }
+          ]
+        },
+        {
+          "project": "unknown",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\npm-cache\\_npx\\1415fee72ff6294b",
+          "dependencies": [
+            {
+              "name": "create-vite",
+              "version": "^8.2.0"
+            }
+          ]
+        },
+        {
+          "project": "unknown",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Microsoft\\TypeScript\\5.8",
+          "dependencies": [
+            {
+              "name": "types-registry",
+              "version": "^0.1.731"
+            },
+            {
+              "name": "@types/adm-zip",
+              "version": "^0.5.7"
+            },
+            {
+              "name": "@types/ansi",
+              "version": "^0.3.6"
+            },
+            {
+              "name": "@types/atomic-sleep",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "@types/body-parser",
+              "version": "^1.19.5"
+            },
+            {
+              "name": "@types/clone",
+              "version": "^2.1.4"
+            },
+            {
+              "name": "@types/content-type",
+              "version": "^1.1.9"
+            },
+            {
+              "name": "@types/debug",
+              "version": "^4.1.12"
+            },
+            {
+              "name": "@types/duplexify",
+              "version": "^3.6.4"
+            },
+            {
+              "name": "@types/end-of-stream",
+              "version": "^1.4.4"
+            },
+            {
+              "name": "@types/events",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "@types/express",
+              "version": "^5.0.3"
+            },
+            {
+              "name": "@types/fast-redact",
+              "version": "^3.0.4"
+            },
+            {
+              "name": "@types/figlet",
+              "version": "^1.7.0"
+            },
+            {
+              "name": "@types/fluent-ffmpeg",
+              "version": "^2.1.27"
+            },
+            {
+              "name": "@types/follow-redirects",
+              "version": "^1.14.4"
+            },
+            {
+              "name": "@types/inherits",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "@types/line-by-line",
+              "version": "^0.1.9"
+            },
+            {
+              "name": "@types/lodash",
+              "version": "^4.17.20"
+            },
+            {
+              "name": "@types/lolcatjs",
+              "version": "^2.4.1"
+            },
+            {
+              "name": "@types/media-typer",
+              "version": "^1.1.3"
+            },
+            {
+              "name": "@types/megajs",
+              "version": "^0.14.7"
+            },
+            {
+              "name": "@types/merge-descriptors",
+              "version": "^1.0.3"
+            },
+            {
+              "name": "@types/ms",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "@types/node-fetch",
+              "version": "^2.6.12"
+            },
+            {
+              "name": "@types/node-os-utils",
+              "version": "^1.3.4"
+            },
+            {
+              "name": "@types/once",
+              "version": "^1.4.5"
+            },
+            {
+              "name": "@types/qrcode",
+              "version": "^1.5.5"
+            },
+            {
+              "name": "@types/qrcode-terminal",
+              "version": "^0.12.2"
+            },
+            {
+              "name": "@types/quick-format-unescaped",
+              "version": "^4.0.3"
+            },
+            {
+              "name": "@types/react",
+              "version": "^19.1.3"
+            },
+            {
+              "name": "@types/readable-stream",
+              "version": "^4.0.21"
+            },
+            {
+              "name": "@types/serve-static",
+              "version": "^1.15.7"
+            },
+            {
+              "name": "@types/sleep",
+              "version": "^6.3.0"
+            },
+            {
+              "name": "@types/split2",
+              "version": "^4.2.3"
+            },
+            {
+              "name": "@types/stream-shift",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "@types/util-deprecate",
+              "version": "^1.0.4"
+            },
+            {
+              "name": "@types/whatwg-url",
+              "version": "^13.0.0"
+            },
+            {
+              "name": "@types/ws",
+              "version": "^8.18.1"
+            },
+            {
+              "name": "@types/yargs",
+              "version": "^17.0.33"
+            },
+            {
+              "name": "@types/yt-search",
+              "version": "^2.10.3"
+            }
+          ]
+        },
+        {
+          "project": "unknown",
+          "path": "C:\\Users\\JOHN EBOH\\AppData\\Local\\Microsoft\\TypeScript\\5.9",
+          "dependencies": [
+            {
+              "name": "types-registry",
+              "version": "^0.1.751"
+            },
+            {
+              "name": "@types/async",
+              "version": "^3.2.25"
+            },
+            {
+              "name": "@types/babel__core",
+              "version": "^7.20.5"
+            },
+            {
+              "name": "@types/bluebird",
+              "version": "^3.5.42"
+            },
+            {
+              "name": "@types/cors",
+              "version": "^2.8.19"
+            },
+            {
+              "name": "@types/debug",
+              "version": "^4.1.12"
+            },
+            {
+              "name": "@types/express",
+              "version": "^5.0.6"
+            },
+            {
+              "name": "@types/extend",
+              "version": "^3.0.4"
+            },
+            {
+              "name": "@types/fluent-ffmpeg",
+              "version": "^2.1.28"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.4"
+            },
+            {
+              "name": "@types/less",
+              "version": "^3.0.8"
+            },
+            {
+              "name": "@types/lodash",
+              "version": "^4.17.20"
+            },
+            {
+              "name": "@types/node-fetch",
+              "version": "^2.6.13"
+            },
+            {
+              "name": "@types/qrcode-terminal",
+              "version": "^0.12.2"
+            },
+            {
+              "name": "@types/react",
+              "version": "^19.2.7"
+            },
+            {
+              "name": "@types/react-dom",
+              "version": "^19.2.2"
+            },
+            {
+              "name": "@types/react-reconciler",
+              "version": "^0.32.3"
+            },
+            {
+              "name": "@types/request",
+              "version": "^2.48.13"
+            },
+            {
+              "name": "@types/request-promise",
+              "version": "^4.1.51"
+            },
+            {
+              "name": "@types/stylus",
+              "version": "^0.48.43"
+            },
+            {
+              "name": "@types/three",
+              "version": "^0.181.0"
+            },
+            {
+              "name": "@types/ws",
+              "version": "^8.18.1"
+            },
+            {
+              "name": "@types/yt-search",
+              "version": "^2.10.3"
+            }
+          ]
+        },
+        {
+          "project": "npm-intellisense",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\christian-kohler.npm-intellisense-1.4.5",
+          "dependencies": [
+            {
+              "name": "@types/mocha",
+              "version": "^9.0.0"
+            },
+            {
+              "name": "@types/node",
+              "version": "^14.17.34"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.0.0"
+            },
+            {
+              "name": "glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^9.1.3"
+            },
+            {
+              "name": "typescript",
+              "version": "^4.5.2"
+            },
+            {
+              "name": "vscode-test",
+              "version": "^1.6.1"
+            }
+          ]
+        },
+        {
+          "project": "codeswing",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\codespaces-contrib.codeswing-0.0.25",
+          "dependencies": [
+            {
+              "name": "@azure/openai",
+              "version": "^1.0.0-beta.11"
+            },
+            {
+              "name": "@vue/component-compiler",
+              "version": "^4.2.3"
+            },
+            {
+              "name": "axios",
+              "version": "^1.6.7"
+            },
+            {
+              "name": "case",
+              "version": "^1.6.3"
+            },
+            {
+              "name": "dayjs",
+              "version": "^1.11.10"
+            },
+            {
+              "name": "debounce",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "form-data",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "less",
+              "version": "^3.12.2"
+            },
+            {
+              "name": "mobx",
+              "version": "^6.13.1"
+            },
+            {
+              "name": "os-browserify",
+              "version": "^0.3.0"
+            },
+            {
+              "name": "path-browserify",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "postcss",
+              "version": "^8.2.6"
+            },
+            {
+              "name": "pug",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "sass",
+              "version": "^1.32.7"
+            },
+            {
+              "name": "sass.js",
+              "version": "^0.11.1"
+            },
+            {
+              "name": "stream-browserify",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "svelte",
+              "version": "^4.1.2"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.3.3"
+            },
+            {
+              "name": "vsls",
+              "version": "^1.0.3015"
+            },
+            {
+              "name": "vue-template-compiler",
+              "version": "^2.7.14"
+            },
+            {
+              "name": "@types/debounce",
+              "version": "^1.2.0"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^7.1.3"
+            },
+            {
+              "name": "@types/node",
+              "version": "^12.11.7"
+            },
+            {
+              "name": "@types/sass",
+              "version": "^1.16.1"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.75.0"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^4.1.1"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^4.1.1"
+            },
+            {
+              "name": "eslint",
+              "version": "^7.9.0"
+            },
+            {
+              "name": "glob",
+              "version": "^10.3.10"
+            },
+            {
+              "name": "markdown-it",
+              "version": "^14.0.0"
+            },
+            {
+              "name": "raw-loader",
+              "version": "^4.0.2"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.5.1"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.3.3"
+            },
+            {
+              "name": "vsce",
+              "version": "^1.95.0"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.90.3"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^5.1.4"
+            }
+          ]
+        },
+        {
+          "project": "prettier-vscode",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\esbenp.prettier-vscode-11.0.2",
+          "dependencies": [
+            {
+              "name": "find-up",
+              "version": "5.0.0"
+            },
+            {
+              "name": "prettier",
+              "version": "^2.8.8"
+            },
+            {
+              "name": "resolve",
+              "version": "^1.22.8"
+            },
+            {
+              "name": "semver",
+              "version": "^7.6.3"
+            },
+            {
+              "name": "vscode-nls",
+              "version": "^5.2.0"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.4"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.7"
+            },
+            {
+              "name": "@types/node",
+              "version": "20.11.30"
+            },
+            {
+              "name": "@types/prettier",
+              "version": "^2.7.2"
+            },
+            {
+              "name": "@types/resolve",
+              "version": "^1.20.3"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^7.5.8"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^17.0.3"
+            },
+            {
+              "name": "@types/tmp",
+              "version": "^0.2.6"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.80.0"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^5.45.0"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^5.45.0"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.4.1"
+            },
+            {
+              "name": "@vscode/test-web",
+              "version": "^0.0.56"
+            },
+            {
+              "name": "copy-webpack-plugin",
+              "version": "^12.0.2"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.31.0"
+            },
+            {
+              "name": "eslint-config-prettier",
+              "version": "^9.1.0"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.2.0"
+            },
+            {
+              "name": "glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "husky",
+              "version": "^9.1.4"
+            },
+            {
+              "name": "lint-staged",
+              "version": "^15.2.9"
+            },
+            {
+              "name": "mocha",
+              "version": "^10.7.3"
+            },
+            {
+              "name": "path-browserify",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "process",
+              "version": "^0.11.10"
+            },
+            {
+              "name": "sinon",
+              "version": "^17.0.1"
+            },
+            {
+              "name": "tmp",
+              "version": "^0.2.3"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.5.1"
+            },
+            {
+              "name": "typescript",
+              "version": "^4.6.3"
+            },
+            {
+              "name": "util",
+              "version": "^0.12.4"
+            },
+            {
+              "name": "vsce",
+              "version": "^2.15.0"
+            },
+            {
+              "name": "vscode-nls-dev",
+              "version": "^4.0.4"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.93.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^5.0.1"
+            }
+          ]
+        },
+        {
+          "project": "code-runner",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\formulahendry.code-runner-0.12.2",
+          "dependencies": [
+            {
+              "name": "applicationinsights",
+              "version": "^0.19.0"
+            },
+            {
+              "name": "micromatch",
+              "version": "^4.0.2"
+            },
+            {
+              "name": "tree-kill",
+              "version": "^1.2.2"
+            },
+            {
+              "name": "@types/micromatch",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^2.2.32"
+            },
+            {
+              "name": "@types/node",
+              "version": "^6.0.40"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.56.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^6.1.4"
+            },
+            {
+              "name": "tslint",
+              "version": "^5.5.0"
+            },
+            {
+              "name": "typescript",
+              "version": "^3.8.3"
+            }
+          ]
+        },
+        {
+          "project": "copilot",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\github.copilot-1.388.0",
+          "dependencies": [
+            {
+              "name": "@adobe/helix-fetch",
+              "version": "github:devm33/helix-fetch#2a08fa939591a0e14f34f611adcc3ed767579e9a"
+            },
+            {
+              "name": "@anthropic-ai/sdk",
+              "version": "^0.56.0"
+            },
+            {
+              "name": "@github/memoize",
+              "version": "1.1.5"
+            },
+            {
+              "name": "@microsoft/1ds-post-js",
+              "version": "^4.3.9"
+            },
+            {
+              "name": "@microsoft/applicationinsights-web-basic",
+              "version": "^3.3.6"
+            },
+            {
+              "name": "@microsoft/tiktokenizer",
+              "version": "^1.0.10"
+            },
+            {
+              "name": "@modelcontextprotocol/sdk",
+              "version": "^1.17.0"
+            },
+            {
+              "name": "@octokit/graphql",
+              "version": "^8.0.1"
+            },
+            {
+              "name": "@octokit/rest",
+              "version": "^22.0.0"
+            },
+            {
+              "name": "@sinclair/typebox",
+              "version": "^0.34.33"
+            },
+            {
+              "name": "@types/vscode-webview",
+              "version": "^1.57.4"
+            },
+            {
+              "name": "@vscode/chat-lib",
+              "version": "^0.0.4"
+            },
+            {
+              "name": "@vscode/codicons",
+              "version": "^0.0.39"
+            },
+            {
+              "name": "@vscode/policy-watcher",
+              "version": "^1.3.2"
+            },
+            {
+              "name": "@vscode/prompt-tsx",
+              "version": "0.4.0-alpha.1"
+            },
+            {
+              "name": "@vscode/webview-ui-toolkit",
+              "version": "^1.3.1"
+            },
+            {
+              "name": "await-lock",
+              "version": "^2.2.2"
+            },
+            {
+              "name": "crypto-js",
+              "version": "^4.2.0"
+            },
+            {
+              "name": "diff",
+              "version": "^8.0.2"
+            },
+            {
+              "name": "dldr",
+              "version": "^0.0.10"
+            },
+            {
+              "name": "events",
+              "version": "^3.3.0"
+            },
+            {
+              "name": "get-stream",
+              "version": "^6.0.1"
+            },
+            {
+              "name": "git-url-parse",
+              "version": "^16.0.3"
+            },
+            {
+              "name": "kerberos",
+              "version": "^2.2.0"
+            },
+            {
+              "name": "mac-ca",
+              "version": "^3.1.3"
+            },
+            {
+              "name": "markdown-it",
+              "version": "^14.1.0"
+            },
+            {
+              "name": "microjob",
+              "version": "^0.7.0"
+            },
+            {
+              "name": "minimatch",
+              "version": "^9.0.3"
+            },
+            {
+              "name": "open",
+              "version": "^10.2.0"
+            },
+            {
+              "name": "os-browserify",
+              "version": "^0.3.0"
+            },
+            {
+              "name": "path-browserify",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "semver",
+              "version": "^7.7.1"
+            },
+            {
+              "name": "shiki",
+              "version": "~1.15.0"
+            },
+            {
+              "name": "source-map-support",
+              "version": "^0.5.21"
+            },
+            {
+              "name": "sqlite3",
+              "version": "^5.1.7"
+            },
+            {
+              "name": "undici",
+              "version": "^7.16.0"
+            },
+            {
+              "name": "uuid",
+              "version": "^11.1.0"
+            },
+            {
+              "name": "vscode-languageclient",
+              "version": "^9.0.0"
+            },
+            {
+              "name": "vscode-languageserver",
+              "version": "^9.0.0"
+            },
+            {
+              "name": "vscode-languageserver-protocol",
+              "version": "^3.17"
+            },
+            {
+              "name": "vscode-languageserver-textdocument",
+              "version": "~1.0.11"
+            },
+            {
+              "name": "vscode-uri",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "web-tree-sitter",
+              "version": "^0.23.0"
+            },
+            {
+              "name": "windows-ca-certs",
+              "version": "^0.2.2"
+            },
+            {
+              "name": "ws",
+              "version": "^8.18.3"
+            },
+            {
+              "name": "yargs",
+              "version": "^17.7.2"
+            },
+            {
+              "name": "@azure/identity",
+              "version": "^4.11.0"
+            },
+            {
+              "name": "@azure/keyvault-secrets",
+              "version": "^4.10.0"
+            },
+            {
+              "name": "@datadog/datadog-ci",
+              "version": "^3.17.0"
+            },
+            {
+              "name": "@github/prettier-config",
+              "version": "0.0.6"
+            },
+            {
+              "name": "@limegrass/eslint-plugin-import-alias",
+              "version": "^1.5.1"
+            },
+            {
+              "name": "@parcel/watcher",
+              "version": "^2.5.1"
+            },
+            {
+              "name": "@types/benchmark",
+              "version": "^2.1.5"
+            },
+            {
+              "name": "@types/crypto-js",
+              "version": "^4.2.2"
+            },
+            {
+              "name": "@types/diff",
+              "version": "^8.0.0"
+            },
+            {
+              "name": "@types/git-url-parse",
+              "version": "^16.0.0"
+            },
+            {
+              "name": "@types/js-yaml",
+              "version": "^4.0.6"
+            },
+            {
+              "name": "@types/kerberos",
+              "version": "^1.1.2"
+            },
+            {
+              "name": "@types/markdown-it",
+              "version": "^14.1.2"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.10"
+            },
+            {
+              "name": "@types/node",
+              "version": "~22.7.0"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^7.7.0"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^17.0.4"
+            },
+            {
+              "name": "@types/uuid",
+              "version": "^10.0.0"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "1.103.0"
+            },
+            {
+              "name": "@types/yargs",
+              "version": "^17.0.24"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.5.2"
+            },
+            {
+              "name": "@vscode/tree-sitter-wasm",
+              "version": "0.0.5-php.2"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^3.6.0"
+            },
+            {
+              "name": "@yao-pkg/pkg",
+              "version": "^6.8.0"
+            },
+            {
+              "name": "benchmark",
+              "version": "^2.1.4"
+            },
+            {
+              "name": "boxen",
+              "version": "^8.0.1"
+            },
+            {
+              "name": "chalk",
+              "version": "^5.4.1"
+            },
+            {
+              "name": "dependency-cruiser",
+              "version": "^17.0.1"
+            },
+            {
+              "name": "electron",
+              "version": "^37.5.1"
+            },
+            {
+              "name": "esbuild",
+              "version": "^0.25.8"
+            },
+            {
+              "name": "esbuild-plugin-copy",
+              "version": "^2.1.1"
+            },
+            {
+              "name": "eslint",
+              "version": "^9.32.0"
+            },
+            {
+              "name": "eslint-formatter-visualstudio",
+              "version": "^8.40.0"
+            },
+            {
+              "name": "eslint-plugin-mocha",
+              "version": "^10.5.0"
+            },
+            {
+              "name": "glob",
+              "version": "^11.0.3"
+            },
+            {
+              "name": "globals",
+              "version": "^16.3.0"
+            },
+            {
+              "name": "js-yaml",
+              "version": "^4.1.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^11.2.2"
+            },
+            {
+              "name": "mocha-junit-reporter",
+              "version": "^2.2.1"
+            },
+            {
+              "name": "mocha-multi-reporters",
+              "version": "^1.5.1"
+            },
+            {
+              "name": "npm-run-all",
+              "version": "^4.1.5"
+            },
+            {
+              "name": "prettier",
+              "version": "^3.5.3"
+            },
+            {
+              "name": "prettier-plugin-organize-imports",
+              "version": "^4.2.0"
+            },
+            {
+              "name": "proxy",
+              "version": "^2.1.1"
+            },
+            {
+              "name": "simple-git",
+              "version": "^3.28.0"
+            },
+            {
+              "name": "sinon",
+              "version": "^20.0.0"
+            },
+            {
+              "name": "ts-dedent",
+              "version": "^2.2.0"
+            },
+            {
+              "name": "tsx",
+              "version": "^4.19.4"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.9.2"
+            },
+            {
+              "name": "typescript-eslint",
+              "version": "^8.39.1"
+            },
+            {
+              "name": "vscode-dts",
+              "version": "^0.3.3"
+            }
+          ]
+        },
+        {
+          "project": "vscode-containers",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-azuretools.vscode-containers-2.3.0",
+          "dependencies": [
+            {
+              "name": "@azure/arm-authorization",
+              "version": "^9.0.0"
+            },
+            {
+              "name": "@azure/arm-containerregistry",
+              "version": "^10.1.0"
+            },
+            {
+              "name": "@azure/storage-blob",
+              "version": "^12.14.0"
+            },
+            {
+              "name": "@microsoft/compose-language-service",
+              "version": "^0.4.0"
+            },
+            {
+              "name": "@microsoft/vscode-azext-azureappservice",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "@microsoft/vscode-azext-azureauth",
+              "version": "^5.1.1"
+            },
+            {
+              "name": "@microsoft/vscode-azext-azureutils",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "@microsoft/vscode-azext-utils",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "@microsoft/vscode-container-client",
+              "version": "^0.5.1"
+            },
+            {
+              "name": "@microsoft/vscode-docker-registries",
+              "version": "^0.4.1"
+            },
+            {
+              "name": "@microsoft/vscode-inproc-mcp",
+              "version": "^0.1.0"
+            },
+            {
+              "name": "@microsoft/vscode-processutils",
+              "version": "^0.2.1"
+            },
+            {
+              "name": "dayjs",
+              "version": "^1.11.7"
+            },
+            {
+              "name": "dockerfile-language-server-nodejs",
+              "version": "^0.15.0"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.1.1"
+            },
+            {
+              "name": "gradle-to-js",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "handlebars",
+              "version": "^4.7.7"
+            },
+            {
+              "name": "semver",
+              "version": "^7.5.2"
+            },
+            {
+              "name": "tar",
+              "version": "^6.2.1"
+            },
+            {
+              "name": "vscode-languageclient",
+              "version": "^9.0.1"
+            },
+            {
+              "name": "vscode-tas-client",
+              "version": "^0.1.75"
+            },
+            {
+              "name": "xml2js",
+              "version": "^0.6.0"
+            },
+            {
+              "name": "zod",
+              "version": "~3"
+            },
+            {
+              "name": "@azure/arm-appservice",
+              "version": "^15.0.0"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.1"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.1"
+            },
+            {
+              "name": "@types/node",
+              "version": "22.x"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^7.3.13"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "1.105.0"
+            },
+            {
+              "name": "@types/xml2js",
+              "version": "^0.4.11"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^8.26.1"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^8.26.1"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.3.9"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "chai",
+              "version": "^5.2.0"
+            },
+            {
+              "name": "copy-webpack-plugin",
+              "version": "^13.0.0"
+            },
+            {
+              "name": "eslint",
+              "version": "^9.22.0"
+            },
+            {
+              "name": "glob",
+              "version": "^11.0.1"
+            },
+            {
+              "name": "mocha",
+              "version": "^11.1.0"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.4.2"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.0.4"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.94.0"
+            },
+            {
+              "name": "webpack-bundle-analyzer",
+              "version": "^4.8.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^6.0.1"
+            }
+          ]
+        },
+        {
+          "project": "vscode-docker",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-azuretools.vscode-docker-2.0.0",
+          "dependencies": [
+            {
+              "name": "@vscode/vsce",
+              "version": "^3.1.0"
+            }
+          ]
+        },
+        {
+          "project": "debugpy",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-python.debugpy-2025.18.0-win32-x64",
+          "dependencies": [
+            {
+              "name": "@vscode/debugadapter",
+              "version": "^1.65.0"
+            },
+            {
+              "name": "@vscode/debugprotocol",
+              "version": "^1.65.0"
+            },
+            {
+              "name": "@vscode/extension-telemetry",
+              "version": "^0.8.4"
+            },
+            {
+              "name": "@vscode/python-extension",
+              "version": "^1.0.6"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.2.0"
+            },
+            {
+              "name": "iconv-lite",
+              "version": "^0.6.3"
+            },
+            {
+              "name": "jsonc-parser",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "lodash",
+              "version": "^4.17.21"
+            },
+            {
+              "name": "vscode-languageclient",
+              "version": "^8.0.2"
+            },
+            {
+              "name": "@types/chai",
+              "version": "^4.1.2"
+            },
+            {
+              "name": "@types/chai-as-promised",
+              "version": "^7.1.0"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.4"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "@types/lodash",
+              "version": "^4.14.104"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^9.1.0"
+            },
+            {
+              "name": "@types/node",
+              "version": "^22.5.0"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^5.5.0"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^10.0.13"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.87.0"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^5.62.0"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^5.62.0"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.3.9"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^2.24.0"
+            },
+            {
+              "name": "chai",
+              "version": "^4.3.7"
+            },
+            {
+              "name": "chai-as-promised",
+              "version": "^7.1.1"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.50.0"
+            },
+            {
+              "name": "glob",
+              "version": "^8.0.3"
+            },
+            {
+              "name": "mocha",
+              "version": "^10.7.0"
+            },
+            {
+              "name": "prettier",
+              "version": "^3.0.3"
+            },
+            {
+              "name": "semver",
+              "version": "^7.5.4"
+            },
+            {
+              "name": "sinon",
+              "version": "^15.0.2"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.3.1"
+            },
+            {
+              "name": "ts-mockito",
+              "version": "^2.6.1"
+            },
+            {
+              "name": "typemoq",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.5.4"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.76.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^4.9.2"
+            }
+          ]
+        },
+        {
+          "project": "python",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-python.python-2025.20.1-win32-x64",
+          "dependencies": [
+            {
+              "name": "@iarna/toml",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "@vscode/extension-telemetry",
+              "version": "^0.8.4"
+            },
+            {
+              "name": "arch",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.2.0"
+            },
+            {
+              "name": "glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "iconv-lite",
+              "version": "^0.6.3"
+            },
+            {
+              "name": "inversify",
+              "version": "^6.0.2"
+            },
+            {
+              "name": "jsonc-parser",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "lodash",
+              "version": "^4.17.21"
+            },
+            {
+              "name": "minimatch",
+              "version": "^5.0.1"
+            },
+            {
+              "name": "named-js-regexp",
+              "version": "^1.3.3"
+            },
+            {
+              "name": "node-stream-zip",
+              "version": "^1.6.0"
+            },
+            {
+              "name": "reflect-metadata",
+              "version": "^0.2.2"
+            },
+            {
+              "name": "rxjs",
+              "version": "^6.5.4"
+            },
+            {
+              "name": "rxjs-compat",
+              "version": "^6.5.4"
+            },
+            {
+              "name": "semver",
+              "version": "^7.5.2"
+            },
+            {
+              "name": "stack-trace",
+              "version": "0.0.10"
+            },
+            {
+              "name": "sudo-prompt",
+              "version": "^9.2.1"
+            },
+            {
+              "name": "tmp",
+              "version": "^0.2.5"
+            },
+            {
+              "name": "uint64be",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "unicode",
+              "version": "^14.0.0"
+            },
+            {
+              "name": "vscode-debugprotocol",
+              "version": "^1.28.0"
+            },
+            {
+              "name": "vscode-jsonrpc",
+              "version": "^9.0.0-next.5"
+            },
+            {
+              "name": "vscode-languageclient",
+              "version": "^10.0.0-next.12"
+            },
+            {
+              "name": "vscode-languageserver-protocol",
+              "version": "^3.17.6-next.10"
+            },
+            {
+              "name": "vscode-tas-client",
+              "version": "^0.1.84"
+            },
+            {
+              "name": "which",
+              "version": "^2.0.2"
+            },
+            {
+              "name": "winreg",
+              "version": "^1.2.4"
+            },
+            {
+              "name": "xml2js",
+              "version": "^0.5.0"
+            },
+            {
+              "name": "@istanbuljs/nyc-config-typescript",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "@types/bent",
+              "version": "^7.3.0"
+            },
+            {
+              "name": "@types/chai",
+              "version": "^4.1.2"
+            },
+            {
+              "name": "@types/chai-arrays",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "@types/chai-as-promised",
+              "version": "^7.1.0"
+            },
+            {
+              "name": "@types/download",
+              "version": "^8.0.1"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.4"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "@types/lodash",
+              "version": "^4.14.104"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^9.1.0"
+            },
+            {
+              "name": "@types/node",
+              "version": "^22.5.0"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^5.5.0"
+            },
+            {
+              "name": "@types/shortid",
+              "version": "^0.0.29"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^17.0.3"
+            },
+            {
+              "name": "@types/stack-trace",
+              "version": "0.0.29"
+            },
+            {
+              "name": "@types/tmp",
+              "version": "^0.0.33"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.95.0"
+            },
+            {
+              "name": "@types/which",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "@types/winreg",
+              "version": "^1.2.30"
+            },
+            {
+              "name": "@types/xml2js",
+              "version": "^0.4.2"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^6.21.0"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^6.21.0"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.3.8"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^2.27.0"
+            },
+            {
+              "name": "bent",
+              "version": "^7.3.12"
+            },
+            {
+              "name": "chai",
+              "version": "^4.1.2"
+            },
+            {
+              "name": "chai-arrays",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "chai-as-promised",
+              "version": "^7.1.1"
+            },
+            {
+              "name": "copy-webpack-plugin",
+              "version": "^9.1.0"
+            },
+            {
+              "name": "cross-env",
+              "version": "^7.0.3"
+            },
+            {
+              "name": "cross-spawn",
+              "version": "^6.0.5"
+            },
+            {
+              "name": "del",
+              "version": "^6.0.0"
+            },
+            {
+              "name": "download",
+              "version": "^8.0.0"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.57.1"
+            },
+            {
+              "name": "eslint-config-prettier",
+              "version": "^8.3.0"
+            },
+            {
+              "name": "eslint-plugin-import",
+              "version": "^2.31.0"
+            },
+            {
+              "name": "eslint-plugin-jsx-a11y",
+              "version": "^6.3.1"
+            },
+            {
+              "name": "eslint-plugin-no-only-tests",
+              "version": "^3.3.0"
+            },
+            {
+              "name": "eslint-plugin-react",
+              "version": "^7.20.3"
+            },
+            {
+              "name": "eslint-plugin-react-hooks",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "expose-loader",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "flat",
+              "version": "^5.0.2"
+            },
+            {
+              "name": "get-port",
+              "version": "^5.1.1"
+            },
+            {
+              "name": "gulp",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "gulp-typescript",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^11.1.0"
+            },
+            {
+              "name": "mocha-junit-reporter",
+              "version": "^2.0.2"
+            },
+            {
+              "name": "mocha-multi-reporters",
+              "version": "^1.1.7"
+            },
+            {
+              "name": "node-has-native-dependencies",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "node-loader",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "node-polyfill-webpack-plugin",
+              "version": "^1.1.4"
+            },
+            {
+              "name": "nyc",
+              "version": "^15.0.0"
+            },
+            {
+              "name": "prettier",
+              "version": "^2.0.2"
+            },
+            {
+              "name": "rewiremock",
+              "version": "^3.13.0"
+            },
+            {
+              "name": "shortid",
+              "version": "^2.2.8"
+            },
+            {
+              "name": "sinon",
+              "version": "^18.0.0"
+            },
+            {
+              "name": "source-map-support",
+              "version": "^0.5.12"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.2.8"
+            },
+            {
+              "name": "ts-mockito",
+              "version": "^2.5.0"
+            },
+            {
+              "name": "ts-node",
+              "version": "^10.7.0"
+            },
+            {
+              "name": "tsconfig-paths-webpack-plugin",
+              "version": "^3.2.0"
+            },
+            {
+              "name": "typemoq",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "typescript",
+              "version": "~5.2"
+            },
+            {
+              "name": "uuid",
+              "version": "^8.3.2"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.76.0"
+            },
+            {
+              "name": "webpack-bundle-analyzer",
+              "version": "^4.5.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^4.9.2"
+            },
+            {
+              "name": "webpack-fix-default-import-plugin",
+              "version": "^1.0.3"
+            },
+            {
+              "name": "webpack-merge",
+              "version": "^5.8.0"
+            },
+            {
+              "name": "webpack-node-externals",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "webpack-require-from",
+              "version": "^1.8.6"
+            },
+            {
+              "name": "worker-loader",
+              "version": "^3.0.8"
+            },
+            {
+              "name": "yargs",
+              "version": "^15.3.1"
+            }
+          ]
+        },
+        {
+          "project": "vscode-pylance",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-python.vscode-pylance-2025.10.4",
+          "dependencies": [
+            {
+              "name": "@vscode/extension-telemetry",
+              "version": "^0.9.8"
+            },
+            {
+              "name": "@vscode/jupyter-extension",
+              "version": "^1.1.1"
+            },
+            {
+              "name": "@vscode/sync-api-common",
+              "version": "^0.9.0"
+            },
+            {
+              "name": "@vscode/sync-api-service",
+              "version": "^0.9.0"
+            },
+            {
+              "name": "ansi-regex",
+              "version": "^6.1.0"
+            },
+            {
+              "name": "buffer",
+              "version": "^6.0.3"
+            },
+            {
+              "name": "events",
+              "version": "^3.3.0"
+            },
+            {
+              "name": "jsonc-parser",
+              "version": "^3.2.0"
+            },
+            {
+              "name": "path-browserify",
+              "version": "^1.0.1"
+            },
+            {
+              "name": "semver",
+              "version": "^7.7.3"
+            },
+            {
+              "name": "smol-toml",
+              "version": "^1.4.2"
+            },
+            {
+              "name": "stream-browserify",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "typescript-char",
+              "version": "^0.0.0"
+            },
+            {
+              "name": "vscode-jsonrpc",
+              "version": "^9.0.0-next.8"
+            },
+            {
+              "name": "vscode-languageclient",
+              "version": "^10.0.0-next.12"
+            },
+            {
+              "name": "vscode-languageserver",
+              "version": "^10.0.0-next.13"
+            },
+            {
+              "name": "vscode-languageserver-protocol",
+              "version": "^3.17.6-next.13"
+            },
+            {
+              "name": "vscode-languageserver-types",
+              "version": "^3.17.6-next.5"
+            },
+            {
+              "name": "vscode-tas-client",
+              "version": "^0.1.84"
+            },
+            {
+              "name": "web-tree-sitter",
+              "version": "^0.24.4"
+            },
+            {
+              "name": "which",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "@types/jest",
+              "version": "^30.0.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.10"
+            },
+            {
+              "name": "@types/node",
+              "version": "^22.18.12"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^17.0.3"
+            },
+            {
+              "name": "@types/source-map-support",
+              "version": "^0.5.10"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.101.0"
+            },
+            {
+              "name": "@types/webpack",
+              "version": "^5.28.5"
+            },
+            {
+              "name": "@types/webpack-env",
+              "version": "^1.18.8"
+            },
+            {
+              "name": "@types/which",
+              "version": "^3.0.4"
+            },
+            {
+              "name": "@vscode/dts",
+              "version": "^0.4.1"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.5.2"
+            },
+            {
+              "name": "@vscode/test-web",
+              "version": "^0.0.74"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^2.32.0"
+            },
+            {
+              "name": "copy-webpack-plugin",
+              "version": "^12.0.2"
+            },
+            {
+              "name": "esbuild-loader",
+              "version": "^4.4.0"
+            },
+            {
+              "name": "javascript-obfuscator",
+              "version": "^4.1.1"
+            },
+            {
+              "name": "jest",
+              "version": "^30.2.0"
+            },
+            {
+              "name": "jest-cli",
+              "version": "^29.7.0"
+            },
+            {
+              "name": "jest-environment-node",
+              "version": "^30.2.0"
+            },
+            {
+              "name": "jest-junit",
+              "version": "^16.0.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^10.8.2"
+            },
+            {
+              "name": "shx",
+              "version": "^0.4.0"
+            },
+            {
+              "name": "sinon",
+              "version": "^19.0.2"
+            },
+            {
+              "name": "source-map-support",
+              "version": "^0.5.21"
+            },
+            {
+              "name": "terser-webpack-plugin",
+              "version": "^5.3.14"
+            },
+            {
+              "name": "ts-jest",
+              "version": "^29.4.5"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.5.4"
+            },
+            {
+              "name": "ts-mockito",
+              "version": "^2.6.1"
+            },
+            {
+              "name": "ts-node",
+              "version": "^10.9.2"
+            },
+            {
+              "name": "typescript",
+              "version": "~5.5.4"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.102.1"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^5.1.4"
+            },
+            {
+              "name": "webpack-env",
+              "version": "^0.8.0"
+            },
+            {
+              "name": "webpack-obfuscator",
+              "version": "^3.5.1"
+            }
+          ]
+        },
+        {
+          "project": "vscode-python-envs",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-python.vscode-python-envs-1.14.0-win32-x64",
+          "dependencies": [
+            {
+              "name": "@iarna/toml",
+              "version": "^2.2.5"
+            },
+            {
+              "name": "@vscode/extension-telemetry",
+              "version": "^0.9.7"
+            },
+            {
+              "name": "@vscode/test-cli",
+              "version": "^0.0.10"
+            },
+            {
+              "name": "dotenv",
+              "version": "^16.4.5"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.2.0"
+            },
+            {
+              "name": "stack-trace",
+              "version": "0.0.10"
+            },
+            {
+              "name": "vscode-jsonrpc",
+              "version": "^9.0.0-next.5"
+            },
+            {
+              "name": "which",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.4"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^8.1.0"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^10.0.1"
+            },
+            {
+              "name": "@types/node",
+              "version": "20.2.5"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^17.0.3"
+            },
+            {
+              "name": "@types/stack-trace",
+              "version": "0.0.29"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.99.0"
+            },
+            {
+              "name": "@types/which",
+              "version": "^3.0.4"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^8.16.0"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^8.16.0"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.3.2"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^2.24.0"
+            },
+            {
+              "name": "eslint",
+              "version": "^9.15.0"
+            },
+            {
+              "name": "glob",
+              "version": "^8.1.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^10.8.2"
+            },
+            {
+              "name": "sinon",
+              "version": "^19.0.2"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.4.3"
+            },
+            {
+              "name": "ts-mockito",
+              "version": "^2.6.1"
+            },
+            {
+              "name": "typemoq",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "typescript",
+              "version": "^5.1.3"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.85.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^5.1.1"
+            }
+          ]
+        },
+        {
+          "project": "LiveServer",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ritwickdey.liveserver-5.7.9",
+          "dependencies": [
+            {
+              "name": "http-shutdown",
+              "version": "^1.2.0"
+            },
+            {
+              "name": "ips",
+              "version": "^2.1.3"
+            },
+            {
+              "name": "live-server",
+              "version": "file:lib\\live-server"
+            },
+            {
+              "name": "opn",
+              "version": "^6.0.0"
+            },
+            {
+              "name": "vsls",
+              "version": "^0.3.967"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^7.1.1"
+            },
+            {
+              "name": "@types/node",
+              "version": "^17.0.6"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.51.0"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "@wdio/cli",
+              "version": "^7.19.3"
+            },
+            {
+              "name": "@wdio/local-runner",
+              "version": "^7.19.3"
+            },
+            {
+              "name": "@wdio/mocha-framework",
+              "version": "^7.19.3"
+            },
+            {
+              "name": "@wdio/spec-reporter",
+              "version": "^7.19.1"
+            },
+            {
+              "name": "glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "husky",
+              "version": "^1.2.1"
+            },
+            {
+              "name": "mocha",
+              "version": "^9.2.2"
+            },
+            {
+              "name": "npm-run-all",
+              "version": "^4.1.5"
+            },
+            {
+              "name": "semver",
+              "version": "^7.3.6"
+            },
+            {
+              "name": "ts-node",
+              "version": "^10.7.0"
+            },
+            {
+              "name": "tslint",
+              "version": "^6.1.3"
+            },
+            {
+              "name": "typescript",
+              "version": "^4.5.4"
+            },
+            {
+              "name": "vsce",
+              "version": "^2.7.0"
+            },
+            {
+              "name": "wdio-vscode-service",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "es5-ext",
+              "version": "0.10.53"
+            }
+          ]
+        },
+        {
+          "project": "python",
+          "path": "C:\\Users\\JOHN EBOH\\.vscode\\extensions\\ms-python.python-2025.20.1-win32-x64\\out\\client",
+          "dependencies": [
+            {
+              "name": "@iarna/toml",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "@vscode/extension-telemetry",
+              "version": "^0.8.4"
+            },
+            {
+              "name": "arch",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "fs-extra",
+              "version": "^11.2.0"
+            },
+            {
+              "name": "glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "iconv-lite",
+              "version": "^0.6.3"
+            },
+            {
+              "name": "inversify",
+              "version": "^6.0.2"
+            },
+            {
+              "name": "jsonc-parser",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "lodash",
+              "version": "^4.17.21"
+            },
+            {
+              "name": "minimatch",
+              "version": "^5.0.1"
+            },
+            {
+              "name": "named-js-regexp",
+              "version": "^1.3.3"
+            },
+            {
+              "name": "node-stream-zip",
+              "version": "^1.6.0"
+            },
+            {
+              "name": "reflect-metadata",
+              "version": "^0.2.2"
+            },
+            {
+              "name": "rxjs",
+              "version": "^6.5.4"
+            },
+            {
+              "name": "rxjs-compat",
+              "version": "^6.5.4"
+            },
+            {
+              "name": "semver",
+              "version": "^7.5.2"
+            },
+            {
+              "name": "stack-trace",
+              "version": "0.0.10"
+            },
+            {
+              "name": "sudo-prompt",
+              "version": "^9.2.1"
+            },
+            {
+              "name": "tmp",
+              "version": "^0.2.5"
+            },
+            {
+              "name": "uint64be",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "unicode",
+              "version": "^14.0.0"
+            },
+            {
+              "name": "vscode-debugprotocol",
+              "version": "^1.28.0"
+            },
+            {
+              "name": "vscode-jsonrpc",
+              "version": "^9.0.0-next.5"
+            },
+            {
+              "name": "vscode-languageclient",
+              "version": "^10.0.0-next.12"
+            },
+            {
+              "name": "vscode-languageserver-protocol",
+              "version": "^3.17.6-next.10"
+            },
+            {
+              "name": "vscode-tas-client",
+              "version": "^0.1.84"
+            },
+            {
+              "name": "which",
+              "version": "^2.0.2"
+            },
+            {
+              "name": "winreg",
+              "version": "^1.2.4"
+            },
+            {
+              "name": "xml2js",
+              "version": "^0.5.0"
+            },
+            {
+              "name": "@istanbuljs/nyc-config-typescript",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "@types/bent",
+              "version": "^7.3.0"
+            },
+            {
+              "name": "@types/chai",
+              "version": "^4.1.2"
+            },
+            {
+              "name": "@types/chai-arrays",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "@types/chai-as-promised",
+              "version": "^7.1.0"
+            },
+            {
+              "name": "@types/download",
+              "version": "^8.0.1"
+            },
+            {
+              "name": "@types/fs-extra",
+              "version": "^11.0.4"
+            },
+            {
+              "name": "@types/glob",
+              "version": "^7.2.0"
+            },
+            {
+              "name": "@types/lodash",
+              "version": "^4.14.104"
+            },
+            {
+              "name": "@types/mocha",
+              "version": "^9.1.0"
+            },
+            {
+              "name": "@types/node",
+              "version": "^22.5.0"
+            },
+            {
+              "name": "@types/semver",
+              "version": "^5.5.0"
+            },
+            {
+              "name": "@types/shortid",
+              "version": "^0.0.29"
+            },
+            {
+              "name": "@types/sinon",
+              "version": "^17.0.3"
+            },
+            {
+              "name": "@types/stack-trace",
+              "version": "0.0.29"
+            },
+            {
+              "name": "@types/tmp",
+              "version": "^0.0.33"
+            },
+            {
+              "name": "@types/vscode",
+              "version": "^1.95.0"
+            },
+            {
+              "name": "@types/which",
+              "version": "^2.0.1"
+            },
+            {
+              "name": "@types/winreg",
+              "version": "^1.2.30"
+            },
+            {
+              "name": "@types/xml2js",
+              "version": "^0.4.2"
+            },
+            {
+              "name": "@typescript-eslint/eslint-plugin",
+              "version": "^6.21.0"
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "version": "^6.21.0"
+            },
+            {
+              "name": "@vscode/test-electron",
+              "version": "^2.3.8"
+            },
+            {
+              "name": "@vscode/vsce",
+              "version": "^2.27.0"
+            },
+            {
+              "name": "bent",
+              "version": "^7.3.12"
+            },
+            {
+              "name": "chai",
+              "version": "^4.1.2"
+            },
+            {
+              "name": "chai-arrays",
+              "version": "^2.0.0"
+            },
+            {
+              "name": "chai-as-promised",
+              "version": "^7.1.1"
+            },
+            {
+              "name": "copy-webpack-plugin",
+              "version": "^9.1.0"
+            },
+            {
+              "name": "cross-env",
+              "version": "^7.0.3"
+            },
+            {
+              "name": "cross-spawn",
+              "version": "^6.0.5"
+            },
+            {
+              "name": "del",
+              "version": "^6.0.0"
+            },
+            {
+              "name": "download",
+              "version": "^8.0.0"
+            },
+            {
+              "name": "eslint",
+              "version": "^8.57.1"
+            },
+            {
+              "name": "eslint-config-prettier",
+              "version": "^8.3.0"
+            },
+            {
+              "name": "eslint-plugin-import",
+              "version": "^2.31.0"
+            },
+            {
+              "name": "eslint-plugin-jsx-a11y",
+              "version": "^6.3.1"
+            },
+            {
+              "name": "eslint-plugin-no-only-tests",
+              "version": "^3.3.0"
+            },
+            {
+              "name": "eslint-plugin-react",
+              "version": "^7.20.3"
+            },
+            {
+              "name": "eslint-plugin-react-hooks",
+              "version": "^4.0.0"
+            },
+            {
+              "name": "expose-loader",
+              "version": "^3.1.0"
+            },
+            {
+              "name": "flat",
+              "version": "^5.0.2"
+            },
+            {
+              "name": "get-port",
+              "version": "^5.1.1"
+            },
+            {
+              "name": "gulp",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "gulp-typescript",
+              "version": "^5.0.0"
+            },
+            {
+              "name": "mocha",
+              "version": "^11.1.0"
+            },
+            {
+              "name": "mocha-junit-reporter",
+              "version": "^2.0.2"
+            },
+            {
+              "name": "mocha-multi-reporters",
+              "version": "^1.1.7"
+            },
+            {
+              "name": "node-has-native-dependencies",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "node-loader",
+              "version": "^1.0.2"
+            },
+            {
+              "name": "node-polyfill-webpack-plugin",
+              "version": "^1.1.4"
+            },
+            {
+              "name": "nyc",
+              "version": "^15.0.0"
+            },
+            {
+              "name": "prettier",
+              "version": "^2.0.2"
+            },
+            {
+              "name": "rewiremock",
+              "version": "^3.13.0"
+            },
+            {
+              "name": "shortid",
+              "version": "^2.2.8"
+            },
+            {
+              "name": "sinon",
+              "version": "^18.0.0"
+            },
+            {
+              "name": "source-map-support",
+              "version": "^0.5.12"
+            },
+            {
+              "name": "ts-loader",
+              "version": "^9.2.8"
+            },
+            {
+              "name": "ts-mockito",
+              "version": "^2.5.0"
+            },
+            {
+              "name": "ts-node",
+              "version": "^10.7.0"
+            },
+            {
+              "name": "tsconfig-paths-webpack-plugin",
+              "version": "^3.2.0"
+            },
+            {
+              "name": "typemoq",
+              "version": "^2.1.0"
+            },
+            {
+              "name": "typescript",
+              "version": "~5.2"
+            },
+            {
+              "name": "uuid",
+              "version": "^8.3.2"
+            },
+            {
+              "name": "webpack",
+              "version": "^5.76.0"
+            },
+            {
+              "name": "webpack-bundle-analyzer",
+              "version": "^4.5.0"
+            },
+            {
+              "name": "webpack-cli",
+              "version": "^4.9.2"
+            },
+            {
+              "name": "webpack-fix-default-import-plugin",
+              "version": "^1.0.3"
+            },
+            {
+              "name": "webpack-merge",
+              "version": "^5.8.0"
+            },
+            {
+              "name": "webpack-node-externals",
+              "version": "^3.0.0"
+            },
+            {
+              "name": "webpack-require-from",
+              "version": "^1.8.6"
+            },
+            {
+              "name": "worker-loader",
+              "version": "^3.0.8"
+            },
+            {
+              "name": "yargs",
+              "version": "^15.3.1"
+            }
+          ]
+        }
+      ],
+      "version": null
+    },
+    "ruby_gem": {
+      "global": []
+    },
+    "rust_cargo": {
+      "global": []
+    },
+    "php_composer": {
+      "global": []
+    }
+  }
+}
